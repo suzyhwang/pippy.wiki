@@ -8,11 +8,13 @@
 >2. 회원가입
 * 유효성 검사 적용
 >3. Home
+---
 ### Advanced
 >1. Follow 
 >2. Likes 
 >3. Comments 
 >4. Mypage
+---
 ### Nightmare
 >1. Chatting
 >2. Explore
