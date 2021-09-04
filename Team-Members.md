@@ -21,7 +21,7 @@
 * Stack :
 * Works :
 
-### 황소영: Front-End
+### 황소영
 * Role : Team Leader
 * Position : Front-End
 * Stack :
