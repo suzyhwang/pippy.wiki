@@ -28,11 +28,15 @@
    - 다른 사람이 봤을 때 어떤 작업을 한건지 충분히 이해할 수 있도록 합니다.
    - 사소한 것을 수정했어도 기입해야 합니다. ex) 변수명 변경
 ### PR 메시지 작성 규칙
-* 커밋메시지와 동일하게 작성하되, 커밋메시지에서 미처 생각나지 않은 내용이 있으면 추가할 것.
+* 앞에 [Client]/[Server] 구분 후, 커밋메시지와 동일하게 작성하되, 커밋메시지에서 미처 생각나지 않은 내용이 있으면 추가할 것.
+* PR 번호 매기기 (전 PR이 #2 라면 내가 하는 PR은 #3) - client, server 구분 X
+### Merge 규칙
+* merge 전 꼭 전체 팀원에게 알린 후 merge 한다.
 ### Prettier Rule 설정
 * Tab Width : 2
 * Auto-Semicolon : Yes
 ### 브랜치(Branch) 규칙
+* 브랜치명 예시 :  [Feature/login] [Feature/signup]
 + Issue/Task Card 생성 시 자동으로 만들어지는 번호(#)와 feature#를 일치시켜야 한다.
    - ex) Task Card #13 => feature13
 * 번호가 한 자리수이어도 feature5보다는 feature05로 기입해 준다.
