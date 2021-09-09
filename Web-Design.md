@@ -1,15 +1,15 @@
 # Login
 
-<img width="1091" alt="로그인" src="https://user-images.githubusercontent.com/85698976/132634678-d94d5d91-729a-41dc-b73a-8efc67c2e5cf.png">
+<img width="1529" alt="스크린샷 2021-09-09 16 05 28" src="https://user-images.githubusercontent.com/85698976/132639041-3efa16ea-5ad5-41ff-bc78-9627131379af.png">
 
 # Home
 
-<img width="1147" alt="홈=트윗" src="https://user-images.githubusercontent.com/85698976/132634606-70f7ead2-edc0-4438-bf40-b33376a159cb.png">
+<img width="1529" alt="스크린샷 2021-09-09 16 05 47" src="https://user-images.githubusercontent.com/85698976/132639094-1816fef2-2aa5-474d-a0c7-f44690d4b948.png">
 
 # Explore
 
-<img width="1146" alt="탐색-찾기" src="https://user-images.githubusercontent.com/85698976/132634879-06b874cc-6305-43ad-ad3c-ee26d609b65a.png">
+<img width="1529" alt="스크린샷 2021-09-09 16 05 59" src="https://user-images.githubusercontent.com/85698976/132639144-5f3417a1-4fc1-4a62-8f04-2eb84cec3779.png">
 
 # Profile
 
-<img width="820" alt="프로필" src="https://user-images.githubusercontent.com/85698976/132634908-c217cfcd-2755-4937-a92f-c17f5aa0a53c.png">
+<img width="1529" alt="스크린샷 2021-09-09 16 06 07" src="https://user-images.githubusercontent.com/85698976/132639186-fef734e9-675f-49c4-b182-0716abe877ec.png">
