@@ -13,7 +13,3 @@
 # Profile
 
 <img width="820" alt="프로필" src="https://user-images.githubusercontent.com/85698976/132634908-c217cfcd-2755-4937-a92f-c17f5aa0a53c.png">
-
-***
-
-<img width="1177" alt="팔로우" src="https://user-images.githubusercontent.com/85698976/132634955-f6b54463-1920-4651-a148-131bfa155f4c.png">> > 
