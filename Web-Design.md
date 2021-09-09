@@ -1,6 +1,6 @@
 ### Login
 
-<img width="1529" alt="스크린샷 2021-09-09 16 08 25" src="https://user-images.githubusercontent.com/85698976/132639292-75c98c85-8f83-482c-87ec-38bc493e8cdd.png">
+<img width="1529" alt="스크린샷 2021-09-09 23 44 48" src="https://user-images.githubusercontent.com/85698976/132707537-cd2e1f0b-b67d-43a5-9f90-4773a3648a90.png">
 
 ### Home
 
