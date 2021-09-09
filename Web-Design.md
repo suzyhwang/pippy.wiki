@@ -1,10 +1,10 @@
-# Home
-
-<img width="1147" alt="홈=트윗" src="https://user-images.githubusercontent.com/85698976/132634606-70f7ead2-edc0-4438-bf40-b33376a159cb.png">
-
 # Login
 
 <img width="1091" alt="로그인" src="https://user-images.githubusercontent.com/85698976/132634678-d94d5d91-729a-41dc-b73a-8efc67c2e5cf.png">
+
+# Home
+
+<img width="1147" alt="홈=트윗" src="https://user-images.githubusercontent.com/85698976/132634606-70f7ead2-edc0-4438-bf40-b33376a159cb.png">
 
 # Explore
 
