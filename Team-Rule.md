@@ -32,6 +32,8 @@
 * PR 번호 매기기 (전 PR이 #2 라면 내가 하는 PR은 #3) - client, server 구분 X
 ### Merge 규칙
 * merge 전 꼭 전체 팀원에게 알린 후 merge 한다.
+### 충돌 발생 시 규칙
+* fix conflict 로 커밋메시지와 PR 메시지를 작성해 merge 한다.
 ### Prettier Rule 설정
 * Tab Width : 2
 * Auto-Semicolon : Yes
