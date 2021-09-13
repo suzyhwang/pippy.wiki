@@ -7,7 +7,7 @@
 * Role : Team Member
 * Position : Front-End
 * Stack :
-* Works :
+* Works : 회원가입 페이지 구현
 
 
 ### 정인용
@@ -20,10 +20,10 @@
 * Role : Team Member
 * Position : Front-End
 * Stack :
-* Works :
+* Works : 비밀번호 찾기 구현
 
 ### 황소영
 * Role : Team Leader
 * Position : Front-End
 * Stack :
-* Works :
+* Works : 로그인 페이지 구현
