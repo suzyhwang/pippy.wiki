@@ -37,9 +37,10 @@
 * Auto-Semicolon : Yes
 ### 브랜치(Branch) 규칙
 * 브랜치명 예시 :  [Feature/login] [Feature/signup]
-+ Issue/Task Card 생성 시 자동으로 만들어지는 번호(#)와 feature#를 일치시켜야 한다.
-   - ex) Task Card #13 => feature13
-* 번호가 한 자리수이어도 feature5보다는 feature05로 기입해 준다.
+
++ ~~Issue/Task Card 생성 시 자동으로 만들어지는 번호(#)와 feature#를 일치시켜야 한다.~~
+   - ~~ex) Task Card #13 => feature13~~
+* ~~번호가 한 자리수이어도 feature5보다는 feature05로 기입해 준다.~~
 * 한 번 사용한 feature branch는 더 이상 push하지 않는다. 한 번 쓴 총알은 사용할 수 없다고 생각하자.
 * 버그수정 시 bugfix# 와 같은 형식을 따르자.
 * 예외적으로 css 스타일을 입히는 Task의 경우 위와 같은 브랜치 Numbering Rule을 적용하지 않는다.
