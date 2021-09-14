@@ -1,6 +1,6 @@
 ## 팀명 
 ### Codemon 👾
-
+![codemon_](https://user-images.githubusercontent.com/82765407/133203277-8e2e98b8-c351-45bc-8893-65ad954e0275.png)
 ## Team Members
 
 ### 박소민
