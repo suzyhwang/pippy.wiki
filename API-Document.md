@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td>GET</td>
-    <td>/user/:userid</td>
+    <td>/user/userinfo</td>
     <td>유저 정보</td>
   </tr>
   <tr>
