@@ -1,4 +1,4 @@
-👩🏻‍💻[API](https://iysh321.gitbook.io/pippy/)
+# 👩🏻‍💻 [API 연결 링크](https://iysh321.gitbook.io/pippy/)
 ### User
 <table>
   <tr>
