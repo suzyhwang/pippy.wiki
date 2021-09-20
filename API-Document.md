@@ -23,7 +23,7 @@
   </tr>
   <tr>
     <td>DELETE</td>
-    <td>/user/userdelete</td>
+    <td>/user/delete</td>
     <td>회원탈퇴</td>
   </tr>
   <tr>
@@ -42,7 +42,7 @@
 <table>
   <tr>
     <td>GET</td>
-    <td>/post/:userid</td>
+    <td>/post/userId</td>
     <td>자신이 쓴 게시글 불러오기</td>
   </tr>
   <tr>
